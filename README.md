@@ -86,6 +86,7 @@ Tools are listed alphabetically within each section. **OSS** marks open-source p
 
 - [Checkmk](https://checkmk.com) - Infrastructure and application monitoring, with an open-source edition.
 - [LibreNMS](https://www.librenms.org) - OSS. Network monitoring with auto-discovery.
+- [probectl](https://github.com/ctlplne/probectl) - Self-hosted monitoring of network devices, interface counters and traps with separate views for each tenant.
 - [PRTG](https://www.paessler.com/prtg) - Sensor-based network monitoring.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - OSS. Self-hosted uptime monitoring with notifications.
 - [Zabbix](https://www.zabbix.com) - OSS. Enterprise monitoring for servers, networks and apps.
